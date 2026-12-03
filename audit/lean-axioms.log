@@ -1,0 +1,3 @@
+'Buckets.ordered_coverage' depends on axioms: [propext]
+'Buckets.exact_sizes' depends on axioms: [propext, Quot.sound]
+'Buckets.each_once' depends on axioms: [propext]

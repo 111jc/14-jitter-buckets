@@ -1,0 +1,14 @@
+{
+  "smooth": {
+    "observed": [],
+    "setup_ms": 1064.6173,
+    "grad_max_abs": 0.0,
+    "weight_max_abs": 0.0
+  },
+  "bursty": {
+    "observed": [],
+    "setup_ms": 0.0666,
+    "grad_max_abs": 0.0,
+    "weight_max_abs": 0.0
+  }
+}

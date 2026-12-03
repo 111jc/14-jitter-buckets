@@ -1,0 +1,13 @@
+\begin{figure}[t]
+\centering
+\input{generated/factor-plot}
+\caption{\tr{Sensitivity of the frozen burst layouts. Rows vary release jitter and collective-service jitter independently. Circles compare joint p95 with the mean model, squares with the tuned cap. Bars show paired 95\% intervals; some fit inside the markers.}{固定突发组布局的敏感性分析。依次改变就绪抖动和通信耗时抖动。圆点表示联合 p95 相对均值模型的降幅，方框表示相对调优固定桶的降幅。线段为配对 95\% 区间，部分区间落在标记内部。}}\label{fig:factor}
+\end{figure}
+\begin{table}[t]
+\caption{\tr{Instrumented Gloo overlap. Times are in ms.}{Gloo 实测规约暴露与重叠时间，单位为 ms。}}\label{tab:overlap}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrr@{}}\toprule
+\tr{Regime}{负载}&\tr{Layout (MiB)}{布局（MiB）}&\tr{Exposed p95}{暴露 p95}&\tr{Outstanding mean}{重叠均值}\\\midrule
+\OverlapRows
+\bottomrule\end{tabular}
+\end{table}

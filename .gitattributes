@@ -1,0 +1,5 @@
+# Freeze hashes cover the exact captured bytes on every checkout.
+* -text
+*.npz binary
+*.gz binary
+*.pdf binary

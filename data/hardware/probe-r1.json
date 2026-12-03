@@ -1,0 +1,134 @@
+{
+  "sentinel_collectives": 2816,
+  "default": {
+    "observed": [
+      1,
+      9
+    ],
+    "setup_ms": 11317.6435,
+    "grad_max_abs": 2.9103830456733704e-10,
+    "weight_max_abs": 3.725290298461914e-09
+  },
+  "1": {
+    "observed": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "setup_ms": 23.9117,
+    "grad_max_abs": 0.0,
+    "weight_max_abs": 0.0
+  },
+  "2": {
+    "observed": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "setup_ms": 37.125,
+    "grad_max_abs": 0.0,
+    "weight_max_abs": 0.0
+  },
+  "3": {
+    "observed": [
+      3,
+      3,
+      3,
+      1
+    ],
+    "setup_ms": 17.4538,
+    "grad_max_abs": 0.0,
+    "weight_max_abs": 0.0
+  },
+  "4": {
+    "observed": [
+      4,
+      4,
+      2
+    ],
+    "setup_ms": 24.2112,
+    "grad_max_abs": 0.0,
+    "weight_max_abs": 0.0
+  },
+  "5": {
+    "observed": [
+      5,
+      5
+    ],
+    "setup_ms": 10.4359,
+    "grad_max_abs": 0.0,
+    "weight_max_abs": 0.0
+  },
+  "6": {
+    "observed": [
+      6,
+      4
+    ],
+    "setup_ms": 26.8454,
+    "grad_max_abs": 0.0,
+    "weight_max_abs": 0.0
+  },
+  "7": {
+    "observed": [
+      7,
+      3
+    ],
+    "setup_ms": 11.9582,
+    "grad_max_abs": 0.0,
+    "weight_max_abs": 0.0
+  },
+  "8": {
+    "observed": [
+      8,
+      2
+    ],
+    "setup_ms": 8.7128,
+    "grad_max_abs": 0.0,
+    "weight_max_abs": 0.0
+  },
+  "9": {
+    "observed": [
+      9,
+      1
+    ],
+    "setup_ms": 11.9371,
+    "grad_max_abs": 0.0,
+    "weight_max_abs": 0.0
+  },
+  "10": {
+    "observed": [
+      10
+    ],
+    "setup_ms": 11.2175,
+    "grad_max_abs": 0.0,
+    "weight_max_abs": 0.0
+  },
+  "25": {
+    "observed": [
+      10
+    ],
+    "setup_ms": 24.9816,
+    "grad_max_abs": 0.0,
+    "weight_max_abs": 0.0
+  },
+  "unequal": {
+    "observed": [
+      2,
+      3,
+      1,
+      4
+    ],
+    "setup_ms": 29.9311,
+    "grad_max_abs": 2.9103830456733704e-10,
+    "weight_max_abs": 3.725290298461914e-09
+  }
+}

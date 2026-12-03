@@ -1,0 +1,6 @@
+name = "jitter_buckets"
+version = "1.0.0"
+defaultTargets = ["Partition"]
+
+[[lean_lib]]
+name = "Partition"

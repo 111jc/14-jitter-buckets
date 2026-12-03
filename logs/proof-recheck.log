@@ -1,0 +1,4 @@
+63 valid partitions and 24 invalid size lists agree
+'Buckets.ordered_coverage' depends on axioms: [propext]
+'Buckets.exact_sizes' depends on axioms: [propext, Quot.sound]
+'Buckets.each_once' depends on axioms: [propext]

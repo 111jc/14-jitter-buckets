@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+proof/.lake/
+tmp/
+jitter-buckets-artifact.zip
+paper/*.aux
+paper/*.log
+paper/*.bbl
+paper/*.blg
+logs/typeset-*.log
+logs/latex-*.log
+logs/tex-environment.log

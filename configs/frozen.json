@@ -1,0 +1,387 @@
+{
+  "primary": "mean of within-block nearest-rank p95 complete step ms",
+  "primary_comparators": [
+    "default",
+    "cap",
+    "mean_model",
+    "empirical_mean"
+  ],
+  "ablations": [
+    "same_k_mean",
+    "marginal"
+  ],
+  "minimum_p95_reduction_percent": 2.0,
+  "maximum_median_increase_percent": 2.0,
+  "maximum_throughput_loss_percent": 2.0,
+  "rule": "Require lower 95% paired interval for p95 reduction >=2%, upper interval for median increase <=2%, lower interval for throughput change >=-2%. Report simulation and wall clock separately.",
+  "throughput": "total examples / sum of end-to-end step times (64 examples per step)",
+  "bootstrap": "10000 paired whole-block draws, percentile intervals; same draw indices across arms",
+  "bootstrap_seed": 14873,
+  "bootstrap_replicates": 10000,
+  "hardware_test_seeds": [
+    3201,
+    3202,
+    3203,
+    3204,
+    3205,
+    3206,
+    3207,
+    3208,
+    3209,
+    3210,
+    3211,
+    3212
+  ],
+  "hardware_test_steps": 80,
+  "simulation_test_seeds": [
+    4101,
+    4102,
+    4103,
+    4104,
+    4105,
+    4106,
+    4107,
+    4108,
+    4109,
+    4110,
+    4111,
+    4112,
+    4113,
+    4114,
+    4115,
+    4116,
+    4117,
+    4118,
+    4119,
+    4120,
+    4121,
+    4122,
+    4123,
+    4124
+  ],
+  "simulation_test_steps": 400,
+  "stopping": "Run all fixed blocks once. Backend error or timeout (90 s) invalidates the stage and is logged. Identical native invocations share measurements. No statistical early stopping or test-based selection.",
+  "precision": "FP32 dense synchronous SGD. Native parity tolerance abs=1e-7 rel=2e-5. Integer-exact sentinel check for SUM and mean.",
+  "budget": "512 positive contiguous layouts, each 1..10 MiB, one static plan per regime. Explicit native caps 1..10 and 25 MiB. No model compilation.",
+  "comparator_selection": "Simulation: smallest pooled development p95 among the four primary references. Hardware: cap and primary reference chosen on mean of the three measured screen-block p95s. Fixed order breaks equal reference scores. Equal native cap scores use smaller cap.",
+  "secondary": "Compare against every reference and both ablations. Matched-K constrains the empirical mean search to the proposed bucket count. Marginal takes p95 of each input separately.",
+  "frozen_at_utc": "2026-12-02T11:34:31.983228+00:00",
+  "hardware": {
+    "smooth": {
+      "specs": {
+        "tail": [
+          4,
+          6
+        ],
+        "empirical_mean": [
+          4,
+          6
+        ],
+        "mean_model": [
+          4,
+          6
+        ],
+        "marginal": [
+          10
+        ],
+        "same_k_mean": [
+          4,
+          6
+        ],
+        "default": "default",
+        "cap": 6
+      },
+      "plans": {
+        "tail": [
+          4,
+          6
+        ],
+        "empirical_mean": [
+          4,
+          6
+        ],
+        "mean_model": [
+          4,
+          6
+        ],
+        "marginal": [
+          10
+        ],
+        "same_k_mean": [
+          4,
+          6
+        ],
+        "default": [
+          1,
+          9
+        ],
+        "cap": [
+          6,
+          4
+        ]
+      },
+      "reference": "cap"
+    },
+    "bursty": {
+      "specs": {
+        "tail": [
+          4,
+          6
+        ],
+        "empirical_mean": [
+          4,
+          6
+        ],
+        "mean_model": [
+          4,
+          6
+        ],
+        "marginal": [
+          10
+        ],
+        "same_k_mean": [
+          4,
+          6
+        ],
+        "default": "default",
+        "cap": 6
+      },
+      "plans": {
+        "tail": [
+          4,
+          6
+        ],
+        "empirical_mean": [
+          4,
+          6
+        ],
+        "mean_model": [
+          4,
+          6
+        ],
+        "marginal": [
+          10
+        ],
+        "same_k_mean": [
+          4,
+          6
+        ],
+        "default": [
+          1,
+          9
+        ],
+        "cap": [
+          6,
+          4
+        ]
+      },
+      "reference": "cap"
+    }
+  },
+  "simulation": {
+    "smooth": {
+      "plans": {
+        "tail": [
+          1,
+          3,
+          3,
+          3
+        ],
+        "empirical_mean": [
+          1,
+          3,
+          3,
+          3
+        ],
+        "mean_model": [
+          1,
+          3,
+          3,
+          3
+        ],
+        "marginal": [
+          1,
+          3,
+          3,
+          3
+        ],
+        "same_k_mean": [
+          1,
+          3,
+          3,
+          3
+        ],
+        "default": [
+          1,
+          9
+        ],
+        "cap": [
+          3,
+          3,
+          3,
+          1
+        ]
+      },
+      "reference": "mean_model"
+    },
+    "bursty": {
+      "plans": {
+        "tail": [
+          1,
+          4,
+          5
+        ],
+        "empirical_mean": [
+          1,
+          3,
+          3,
+          3
+        ],
+        "mean_model": [
+          1,
+          3,
+          3,
+          3
+        ],
+        "marginal": [
+          1,
+          5,
+          4
+        ],
+        "same_k_mean": [
+          2,
+          4,
+          4
+        ],
+        "default": [
+          1,
+          9
+        ],
+        "cap": [
+          5,
+          5
+        ]
+      },
+      "reference": "cap"
+    },
+    "zero": {
+      "plans": {
+        "tail": [
+          1,
+          3,
+          3,
+          3
+        ],
+        "empirical_mean": [
+          1,
+          3,
+          3,
+          3
+        ],
+        "mean_model": [
+          1,
+          3,
+          3,
+          3
+        ],
+        "marginal": [
+          1,
+          3,
+          3,
+          3
+        ],
+        "same_k_mean": [
+          1,
+          3,
+          3,
+          3
+        ],
+        "default": [
+          1,
+          9
+        ],
+        "cap": [
+          3,
+          3,
+          3,
+          1
+        ]
+      },
+      "reference": "mean_model"
+    },
+    "saturated": {
+      "plans": {
+        "tail": [
+          1,
+          9
+        ],
+        "empirical_mean": [
+          1,
+          1,
+          8
+        ],
+        "mean_model": [
+          1,
+          9
+        ],
+        "marginal": [
+          1,
+          9
+        ],
+        "same_k_mean": [
+          1,
+          9
+        ],
+        "default": [
+          1,
+          9
+        ],
+        "cap": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reference": "default"
+    }
+  },
+  "development_sha256": {
+    "configs/design.json": "e5b7dcb4974c305d444ba47c8a2823bb6a7fb931e7c6d7e36677f12bc73d6f13",
+    "configs/protocol.json": "519f0bdb45ece48cda856426029ab9b45c52d7fed59de3fac6b43695d0c84888",
+    "results/development.json": "7a46ba2fd5975dd57aa8ebab69bed931fd11508743d4a33ba7d2582e2e7fd9ad",
+    "results/screen.json": "74b8a1f17927207622734c553a9942f5ce6dcdded988fb786807f2f3f47a1c99",
+    "results/dev-candidates.csv": "e6e0ca0fa5ef2d228c02e5343c0f6ad959f8ee2b41abe5da4cf695b6470210af",
+    "src/common.py": "4c686e01cfef42f2f557f8438733fe9cb7b74c87bba1f3b7bc673217148be150",
+    "src/develop.py": "56eff6f5c8d1ea688c224e7e5b259b9cbb606c9a29563477fd65bcc000bafa30",
+    "src/evaluate.py": "8383ccb292ac23506facf3ca6907436e8f28e84136400815f66796ae09451575",
+    "src/freeze.py": "34bf1902a3aec4fbed1fbecefc9bd7312afc25c14c23caf9e21c4c3e5c93e823",
+    "src/hardware.py": "76d08ca14132bc3486f593413e7e2d50d740fb0f825f2727b0dc91a2399141bc",
+    "src/measure.py": "c9be70ec2d17cc84d2d2a6c956b9bf3c1b102f643c7060e0101c517cc7f5388b",
+    "src/replay.py": "eec7bbc23dae4dfcf44a91400be7faafe88ff83ab8b2db216811167c87e5fbe6",
+    "data/development/hardware-bursty.npz": "07c65f0b454b78cb8dbfaa2b51e9b9ccaadaf661f2d8bd633dcb7f2ab9c9c0c2",
+    "data/development/hardware-smooth.npz": "1a15e96dee1a8ecc13bfcc7f40f0b17e56b7cad738272c3ffab72b3aa323d1f3",
+    "data/development/simulation-bursty.npz": "7cc2f3909b055ddd0cfae0351d15ba283a19d05b8e9be2617a08e89fd9e5a46a",
+    "data/development/simulation-saturated.npz": "26e75286bbcc0971a568d6325eeb969e20cfdd5fbf9a306b5c46f24863117ecb",
+    "data/development/simulation-smooth.npz": "b22ee4c918df61132d9d5c3238e4141902cb87a3dfa8c55e4b29184864ef8f99",
+    "data/development/simulation-zero.npz": "bfda5b9562642a5a0bff6ec77775cb5d7e8d072191da6a4b2854a1bc5e1f3ab3",
+    "data/hardware/calibration-r0.json": "dc6d51b40835a3b246331927453da14c7799413510ebda8c57102636b21620cc",
+    "data/hardware/calibration-r0.jsonl.gz": "cd6d3e279edbff9d831526302c58c1b071fd22778a2ad554196b612a09ed866e",
+    "data/hardware/calibration-r1.json": "021202f136edfa9888762d93e2f8004073645a2bd9c88cdfb38d21ae3d2d4d31",
+    "data/hardware/calibration-r1.jsonl.gz": "c729015932376253c5c4388f848edfdf67ca5c4a12252cc9ab80c9c78be63fb7",
+    "data/hardware/probe-r0.json": "9e3160f0f00171c8253658c72c4e85d22a9d0b72e4a71abd0345aeeee23c81f8",
+    "data/hardware/probe-r0.jsonl.gz": "9aa874a09787c5d94bea0b2392680a9218391bdf67a4e7e95fa31f9078abceab",
+    "data/hardware/probe-r1.json": "57b80d0a000aac8d93df1580fc0bccfab067a3e8bcfa03bd0e076bd4b59210e9",
+    "data/hardware/probe-r1.jsonl.gz": "9d81faea9c21901aaf12803b340b95e84ac6fa64c7ae7a95112e57735d7169ea",
+    "data/hardware/screen-r0.json": "454f970b7046066eb1020ba89e88b1dcaf12427072d6d1a2db9068ce5ad857ef",
+    "data/hardware/screen-r0.jsonl.gz": "a985a63d475dfc412ef57bf776065f35e8c4b608ffef3a8f57378e98faf4918d",
+    "data/hardware/screen-r1.json": "d142eb45df8869e3930a436c542ca16ff79c53204e044962d4b39504f8823592",
+    "data/hardware/screen-r1.jsonl.gz": "dd376f20c0c3b8d818e658a4e801f34c78052c9594c727f40402ed4e33699f89"
+  }
+}

@@ -1,0 +1,10 @@
+\begin{table}[t]
+\centering
+\caption{\tr{Repeat acquisition on the same host. p95 is in ms. A positive change means the joint layout took longer than the tuned cap.}{同机再次采集的实机结果。p95 单位为 ms，变化为正表示联合布局比调优固定桶慢。}}\label{tab:repeat}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrl@{}}\toprule
+\tr{Regime}{负载}&\tr{Tuned cap}{调优固定桶}&\tr{Joint p95}{联合 p95}&\tr{Change, \% [95\% interval]}{变化，\% [95\% 区间]}\\ \midrule
+\tr{Low jitter}{低抖动}&\RepeatLowCap&\RepeatLowJoint&$\RepeatLowChange\ [\RepeatLowLo,\RepeatLowHi]$\\
+\tr{Bursts}{突发}&\RepeatBurstCap&\RepeatBurstJoint&$\RepeatBurstChange\ [\RepeatBurstLo,\RepeatBurstHi]$\\
+\bottomrule\end{tabular}
+\end{table}

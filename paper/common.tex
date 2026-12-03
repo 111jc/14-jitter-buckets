@@ -1,0 +1,25 @@
+\usepackage{fontspec,amsmath,booktabs,array,cite,url,tikz,balance}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{texgyretermes-regular.otf}[BoldFont=texgyretermes-bold.otf,ItalicFont=texgyretermes-italic.otf,BoldItalicFont=texgyretermes-bolditalic.otf]}
+\urlstyle{same}
+\newcommand{\timelineeq}{%
+\begin{equation}\label{eq:timeline}
+\begin{aligned}
+ R_{tj}&=\max_{r,\,i\in B_j} r_{tri},\qquad F_{t0}=0,\\
+ F_{tj}&=\max(R_{tj},F_{t,j-1})+c_t(|B_j|).
+\end{aligned}
+\end{equation}}
+\newcommand{\selectioneq}{%
+\begin{equation}\label{eq:selection}
+ T_t(P)=F_{tK}+u_t,\qquad
+ P^\star\in\arg\min_{P\in\mathcal P} Q_{.95,t}\{T_t(P)\}.
+\end{equation}}
+\newcommand{\walleq}{%
+\begin{equation}\label{eq:wall}
+ W_t=\max_r e_{tr}-\min_r s_{tr},\qquad
+ G=\frac{1000\cdot64N}{\sum_{t=1}^{N}W_t}.
+\end{equation}}
+\input{generated/values}
+\input{generated/retest}
+\input{generated/performance}
+\input{generated/paired}
+\input{generated/overlap}

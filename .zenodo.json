@@ -1,0 +1,11 @@
+{
+  "title": "Do Gradient-Readiness Tails Help Choose Communication Buckets? (Reproducibility Artifact)",
+  "upload_type": "software",
+  "description": "<p>Jiacong Liang's reproducibility artifact for an independent bilingual technical report on gradient bucketing and p95 step latency. Includes both IEEE-layout PDFs and their LaTeX sources, synthetic and measured CPU/Gloo rank traces, the frozen policies, an independent native execution of the test workload, scripts and a checked Lean 4 project.</p><p>Code and Lean proofs: MIT. Original papers, figures, and generated or measured data: CC BY 4.0. Scope and third-party notices are in NOTICE.md. The DOI identifies the software artifact. Source: <a href=\"https://github.com/111jc/14-jitter-buckets\">111jc/14-jitter-buckets</a>.</p>",
+  "creators": [{"name": "Liang, Jiacong"}],
+  "license": "mit",
+  "access_right": "open",
+  "version": "v1.0.0",
+  "publication_date": "2026-12-03",
+  "keywords": ["data-parallel training", "gradient bucketing", "tail latency", "reproducibility", "Lean 4"]
+}

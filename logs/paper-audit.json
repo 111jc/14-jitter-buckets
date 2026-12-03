@@ -1,0 +1,112 @@
+{
+  "en": {
+    "labels": {
+      "eq:timeline": "1",
+      "eq:selection": "2",
+      "fig:factor": "1",
+      "eq:wall": "3",
+      "tab:performance": "I",
+      "tab:paired": "II",
+      "tab:overlap": "III",
+      "tab:repeat": "IV"
+    },
+    "cites": [
+      "llama2024",
+      "li2020,torch211",
+      "shi2021",
+      "gao2023,song2025",
+      "meng2026,wen2026"
+    ],
+    "reference_numbers": [
+      [
+        "llama2024",
+        "1"
+      ],
+      [
+        "li2020",
+        "2"
+      ],
+      [
+        "torch211",
+        "3"
+      ],
+      [
+        "shi2021",
+        "4"
+      ],
+      [
+        "gao2023",
+        "5"
+      ],
+      [
+        "song2025",
+        "6"
+      ],
+      [
+        "meng2026",
+        "7"
+      ],
+      [
+        "wen2026",
+        "8"
+      ]
+    ],
+    "overfull": [],
+    "pdf_sha256": "77d753ddf62747f0ee877fa694a47983ca7d32a004d4e5c5c84c5cb9bab631b2"
+  },
+  "zh": {
+    "labels": {
+      "eq:timeline": "1",
+      "eq:selection": "2",
+      "eq:wall": "3",
+      "fig:factor": "1",
+      "tab:performance": "I",
+      "tab:paired": "II",
+      "tab:overlap": "III",
+      "tab:repeat": "IV"
+    },
+    "cites": [
+      "llama2024",
+      "li2020,torch211",
+      "shi2021",
+      "gao2023,song2025",
+      "meng2026,wen2026"
+    ],
+    "reference_numbers": [
+      [
+        "llama2024",
+        "1"
+      ],
+      [
+        "li2020",
+        "2"
+      ],
+      [
+        "torch211",
+        "3"
+      ],
+      [
+        "shi2021",
+        "4"
+      ],
+      [
+        "gao2023",
+        "5"
+      ],
+      [
+        "song2025",
+        "6"
+      ],
+      [
+        "meng2026",
+        "7"
+      ],
+      [
+        "wen2026",
+        "8"
+      ]
+    ],
+    "overfull": [],
+    "pdf_sha256": "aa82b4242a6c96bb0e5d24c8f3cf0a25ef4e910dfadb1874c6e8c17f57d0b02e"
+  }
+}

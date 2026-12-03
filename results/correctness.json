@@ -1,0 +1,26 @@
+{
+  "sentinel_layouts": 512,
+  "exact_sum_and_mean_bucket_calls_per_rank": 2816,
+  "native_reference_steps_per_layout": 7,
+  "native_reference_layouts": [
+    [
+      1,
+      9
+    ],
+    [
+      2,
+      3,
+      1,
+      4
+    ]
+  ],
+  "max_abs_gradient_difference": 2.9103830456733704e-10,
+  "max_abs_weight_difference": 3.725290298461914e-09,
+  "rank_order_audited_steps": {
+    "probe": 26,
+    "calibration": 240,
+    "screen": 3360,
+    "test": 7680
+  },
+  "max_mean_rank_loss_difference": 0.0
+}

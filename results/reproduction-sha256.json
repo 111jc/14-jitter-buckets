@@ -1,0 +1,20 @@
+{
+  "paper/generated/factor-plot.tex": "3ac06be50f3d4135313c5a4a1b244747f0f94619604f4cd437842c441244ccd4",
+  "paper/generated/overlap.tex": "01fd79d86f04976c12f87e8f5031126ba9adf39b8ff59c602eb29e053905d5f4",
+  "paper/generated/paired.tex": "9ea813b09fc1e844e8bd2fa53dcc54a298383528ff6bd8abd4b61cb650c84d00",
+  "paper/generated/performance.tex": "b050529469d52e280f9d00ba08229627614b73dc20ae0098679023e0a82e1936",
+  "paper/generated/values.tex": "e0dc18efc755ea6ccaab5b797633cf65aaad9459802c7ab6846c8f6518e8f3e1",
+  "results/blocks.csv": "6c73906a3b7f6fc575525c753bd81076ccf9e9153f654a18e9e7987be6e30dd2",
+  "results/correctness.json": "721b6d0d5a79c27aa889f1a76399f698376b1cb35921e84bacd23bcffb1605ea",
+  "results/costs.json": "b1b9a43627a0f9b250944493bba27ca9d4e82b3eeaf027ee3707fea8e8191e55",
+  "results/evidence.json": "fac12e38dd10f2ff5d7cef9795f1286d4770fd178b5d3030afe21bf7023363d6",
+  "results/gloo-service.csv": "74cf4804c025b8c7bea2f03296b0ed1c917190c68d7dbdb3767945d4476b7380",
+  "results/matched-means.json": "0974d266381e7627e579fe798af0687e1d595a7ba98ed7955037910d96fa4141",
+  "results/mechanism.csv": "3c7f8539cfca4c20de89e0b2bb23adec792ea68b97c99a7e6469d98ce19ee443",
+  "results/methods.csv": "b5db09f81e1999a29c5e95b2dc71bccf50565b911e3e52fd490e6cef6fc362cc",
+  "results/paired.csv": "4af93467072e20f76ecc1e25fc7ead6ec9257d72d62a99ceb44fadc5ddfa8b7d",
+  "results/readiness-ablation.json": "a3cd461f6b88d2e7757b01fab8cbefb48cc640700f43438396c975048ea6943d",
+  "audit/retest-results.json": "ac25ab3db44e8d4681a56dc3e83a88792ed978fc8660939c4650b8b1f3c12126",
+  "audit/retest-blocks.csv": "95c6c03c15b220728a78bf7f3edfbe5b4f671f1e8a01ff18bf7afe356f1d64b9",
+  "paper/generated/retest.tex": "d317c9a9137b6533b7b433890e687ca8463f4326e821e2d2d96836795f1dee2b"
+}

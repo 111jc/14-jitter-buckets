@@ -1,0 +1,7 @@
+simulation/smooth mean_model p95 savings % [95% CI] [0. 0. 0.] all gates False
+simulation/bursty cap p95 savings % [95% CI] [4.107 4.042 4.168] all gates True
+simulation/zero mean_model p95 savings % [95% CI] [0. 0. 0.] all gates False
+simulation/saturated default p95 savings % [95% CI] [0. 0. 0.] all gates False
+hardware/smooth cap p95 savings % [95% CI] [-4.48  -9.532  0.365] all gates False
+hardware/bursty cap p95 savings % [95% CI] [ -8.074 -12.718  -3.613] all gates False
+{'timed_physical_steps': 7680, 'logical_hardware_method_steps': 13440, 'max_mean_rank_loss_difference': 0.0, 'eager_compile_ms': 0, 'warmup_ms_per_condition_mean': 399.85571458333334, 'setup_ms_rank0_median': 8.66145, 'setup_ms_rank0_max': 1547.8416}

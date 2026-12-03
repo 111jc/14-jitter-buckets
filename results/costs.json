@@ -1,0 +1,9 @@
+{
+  "timed_physical_steps": 7680,
+  "logical_hardware_method_steps": 13440,
+  "max_mean_rank_loss_difference": 0.0,
+  "eager_compile_ms": 0,
+  "warmup_ms_per_condition_mean": 399.85571458333334,
+  "setup_ms_rank0_median": 8.66145,
+  "setup_ms_rank0_max": 1547.8416
+}

@@ -1,0 +1,18 @@
+{
+  "logs/hardware-probe.log": {
+    "original_sha256": "411cf5f40603d7c58500856c03d199c352d2997fa06750c865a059c70c6d40b0",
+    "public_sha256": "c97d89a0168d6526fdc779ac7e0fb30acd89afd3b7cbcab3ddb81b766edfea7f"
+  },
+  "logs/hardware-calibration.log": {
+    "original_sha256": "6d857542c9c9e84bcc4b5df50c30e18937b1c6e5be280d988213a6c204a6e55c",
+    "public_sha256": "78122ff91f236c9459035fc7b7a20fd9733338a45c11f73901cf8da59d2ebe19"
+  },
+  "logs/hardware-screen.log": {
+    "original_sha256": "5dae87d3f8c5a22fa51352999f365b95f302eb8f777e19ff3a94d80c924a148d",
+    "public_sha256": "874bfb23d17e802599f8901b2822a3536202cdc69b89ef4bd1dd37b30afa7f7b"
+  },
+  "logs/hardware-test.log": {
+    "original_sha256": "fef10746e6ed3c68948c76baf0c0f24258019755c9652a423568ab1e9c827890",
+    "public_sha256": "18c47fecf780aa2e42eb7b925735e38259668d1ae3268262852ad6bcc01b15a8"
+  }
+}

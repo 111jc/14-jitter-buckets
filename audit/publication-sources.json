@@ -1,0 +1,121 @@
+[
+  {
+    "doi": "10.14778/3415478.3415530",
+    "title": "PyTorch distributed",
+    "authors": [
+      "Shen Li",
+      "Yanli Zhao",
+      "Rohan Varma",
+      "Omkar Salpekar",
+      "Pieter Noordhuis",
+      "Teng Li",
+      "Adam Paszke",
+      "Jeff Smith",
+      "Brian Vaughan",
+      "Pritam Damania",
+      "Soumith Chintala"
+    ],
+    "venue": "Proceedings of the VLDB Endowment",
+    "published": [
+      2020,
+      8
+    ],
+    "volume": "13",
+    "pages": "3005-3018",
+    "article": null
+  },
+  {
+    "doi": "10.1109/TPDS.2021.3052862",
+    "title": "MG-WFBP: Merging Gradients Wisely for Efficient Communication in Distributed Deep Learning",
+    "authors": [
+      "Shaohuai Shi",
+      "Xiaowen Chu",
+      "Bo Li"
+    ],
+    "venue": "IEEE Transactions on Parallel and Distributed Systems",
+    "published": [
+      2021,
+      8,
+      1
+    ],
+    "volume": "32",
+    "pages": "1903-1917",
+    "article": null
+  },
+  {
+    "doi": "10.1016/j.parco.2023.103053",
+    "title": "OF-WFBP: A near-optimal communication mechanism for tensor fusion in distributed deep learning",
+    "authors": [
+      "Yunqi Gao",
+      "Zechao Zhang",
+      "Bing Hu",
+      "A-Long Jin",
+      "Chunming Wu"
+    ],
+    "venue": "Parallel Computing",
+    "published": [
+      2023,
+      11
+    ],
+    "volume": "118",
+    "pages": "103053",
+    "article": "103053"
+  },
+  {
+    "doi": "10.1016/j.jpdc.2024.104997",
+    "title": "OASR-WFBP: An overlapping aware start-up sharing gradient merging strategy for efficient communication in distributed deep learning",
+    "authors": [
+      "Yingjie Song",
+      "Zhuo Tang",
+      "Yaohua Wang",
+      "Xiong Xiao",
+      "Zhizhong Liu",
+      "Jing Xia",
+      "Kenli Li"
+    ],
+    "venue": "Journal of Parallel and Distributed Computing",
+    "published": [
+      2025,
+      2
+    ],
+    "volume": "196",
+    "pages": "104997",
+    "article": "104997"
+  },
+  {
+    "doi": "10.1016/j.future.2025.108103",
+    "title": "DeFT: Relaxing data dependencies for efficient communication scheduling in distributed training",
+    "authors": [
+      "Lin Meng",
+      "Yuzhong Sun",
+      "Jie Zhu"
+    ],
+    "venue": "Future Generation Computer Systems",
+    "published": [
+      2026,
+      2
+    ],
+    "volume": "175",
+    "pages": "108103",
+    "article": "108103"
+  },
+  {
+    "doi": "10.3390/aerospace13111021",
+    "title": "Dynamic Load Balancing and Communication Optimization for Data-Parallel Training on Heterogeneous Clusters",
+    "authors": [
+      "Ruiming Wen",
+      "Wenjing Hou",
+      "Hongchen Wen",
+      "Wenhong Tian"
+    ],
+    "venue": "Aerospace",
+    "published": [
+      2026,
+      11,
+      3
+    ],
+    "volume": "13",
+    "pages": "1021",
+    "article": null
+  }
+]

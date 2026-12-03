@@ -1,0 +1,21 @@
+{
+  "primary": "mean of within-block nearest-rank p95 complete step ms",
+  "primary_comparators": ["default", "cap", "mean_model", "empirical_mean"],
+  "ablations": ["same_k_mean", "marginal"],
+  "minimum_p95_reduction_percent": 2.0,
+  "maximum_median_increase_percent": 2.0,
+  "maximum_throughput_loss_percent": 2.0,
+  "rule": "Require lower 95% paired interval for p95 reduction >=2%, upper interval for median increase <=2%, lower interval for throughput change >=-2%. Report simulation and wall clock separately.",
+  "throughput": "total examples / sum of end-to-end step times (64 examples per step)",
+  "bootstrap": "10000 paired whole-block draws, percentile intervals; same draw indices across arms",
+  "bootstrap_seed": 14873, "bootstrap_replicates": 10000,
+  "hardware_test_seeds": [3201,3202,3203,3204,3205,3206,3207,3208,3209,3210,3211,3212],
+  "hardware_test_steps": 80,
+  "simulation_test_seeds": [4101,4102,4103,4104,4105,4106,4107,4108,4109,4110,4111,4112,4113,4114,4115,4116,4117,4118,4119,4120,4121,4122,4123,4124],
+  "simulation_test_steps": 400,
+  "stopping": "Run all fixed blocks once. Backend error or timeout (90 s) invalidates the stage and is logged. Identical native invocations share measurements. No statistical early stopping or test-based selection.",
+  "precision": "FP32 dense synchronous SGD. Native parity tolerance abs=1e-7 rel=2e-5. Integer-exact sentinel check for SUM and mean.",
+  "budget": "512 positive contiguous layouts, each 1..10 MiB, one static plan per regime. Explicit native caps 1..10 and 25 MiB. No model compilation.",
+  "comparator_selection": "Simulation: smallest pooled development p95 among the four primary references. Hardware: cap and primary reference chosen on mean of the three measured screen-block p95s. Fixed order breaks equal reference scores. Equal native cap scores use smaller cap.",
+  "secondary": "Compare against every reference and both ablations. Matched-K constrains the empirical mean search to the proposed bucket count. Marginal takes p95 of each input separately."
+}

@@ -1,0 +1,7 @@
+2026-12-02T11:34:31.983228+00:00 SHA256 3f3076eb6e268d7bdcf06ccb309e391e4e18970be3610e87cadd98168ca3e66f
+simulation smooth reference mean_model candidate [1, 3, 3, 3]
+simulation bursty reference cap candidate [1, 4, 5]
+simulation zero reference mean_model candidate [1, 3, 3, 3]
+simulation saturated reference default candidate [1, 9]
+hardware smooth reference cap candidate [4, 6]
+hardware bursty reference cap candidate [4, 6]

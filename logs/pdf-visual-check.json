@@ -1,0 +1,93 @@
+{
+  "en": {
+    "pages": 4,
+    "template": "IEEEtran conference, US Letter",
+    "visually_checked": true,
+    "dpi": 112,
+    "pdf_sha256": "77d753ddf62747f0ee877fa694a47983ca7d32a004d4e5c5c84c5cb9bab631b2",
+    "image_sha256": [
+      "b68d5279945d1124e28b07898c6a293d1351eec31a1e644a4e84c18b428a91f9",
+      "61bb923d2eae837246c9a13b10615dde98808be3d346244c79d8ec8fa57bbf4e",
+      "008fa85db0d8fc821e643e77b15283f9791b0fded1ffdda93a2c5833a56038ed",
+      "90ee191ba8eb04f4d4042ba2aedff79b501f3721655c586fda246c6383ffa287"
+    ],
+    "embedded_font_names": [
+      "AKHCZK+CMMI7",
+      "BZIVMZ+TimesNewRomanPS-BoldItalicMT",
+      "CAFSZL+CMR10",
+      "DDIEWW+CMSY7",
+      "FKPJSN+CMMI5",
+      "IHAIZV+TimesNewRomanPSMT",
+      "IXFAWU+TimesNewRomanPS-BoldMT",
+      "JAGKKY+CMEX10",
+      "KPXLOM+CMR8",
+      "NOMARO+CMMI8",
+      "PVTTLK+CMSY10",
+      "TQTHRL+TimesNewRomanPS-ItalicMT",
+      "UTACNV+CMSY8",
+      "VDVGTR+CMR7",
+      "YEUUOC+CMMI10"
+    ]
+  },
+  "zh": {
+    "pages": 4,
+    "template": "IEEEtran conference, US Letter",
+    "visually_checked": true,
+    "dpi": 112,
+    "pdf_sha256": "aa82b4242a6c96bb0e5d24c8f3cf0a25ef4e910dfadb1874c6e8c17f57d0b02e",
+    "image_sha256": [
+      "3a680e7368e115f3123ac303ac78bb63f549d88320cec1b003c4073b848b4fc6",
+      "fec8c51b1b06786ed1c91322f37891808052ed69912b03e25fd6516dba0daee1",
+      "8b350bfd09c48f6258a852874c7a5deb5eb85a6bfa9829ae95877726b8bcb037",
+      "8783e3798ebec53e931da47cfb0617ee3999e80c77bd11707e138a46f4d61c93"
+    ],
+    "embedded_font_names": [
+      "AKHCZK+TimesNewRomanPS-ItalicMT",
+      "BZIVMZ+TimesNewRomanPSMT",
+      "CAFSZL+CMMI7",
+      "DDIEWW+CMR7",
+      "DZGKAF+CMSY8",
+      "FKPJSN+CMR10",
+      "FZDNHS+CMMI8",
+      "IHAIZV+SimSun",
+      "IXFAWU+SimHei",
+      "JAGKKY+CMMI5",
+      "KPXLOM+CMEX10",
+      "NOMARO+CMSY10",
+      "PVTTLK+CMSY7",
+      "TQTHRL+TimesNewRomanPS-BoldMT",
+      "UTACNV+CMR8",
+      "VDVGTR+CMMI10",
+      "YEUUOC+KaiTi"
+    ]
+  },
+  "shared_labels": {
+    "eq:timeline": "1",
+    "eq:selection": "2",
+    "fig:factor": "1",
+    "eq:wall": "3",
+    "tab:performance": "I",
+    "tab:paired": "II",
+    "tab:overlap": "III",
+    "tab:repeat": "IV"
+  },
+  "reference_count": 8,
+  "numeric_strings_verified": [
+    "5.747",
+    "5.511",
+    "4.11",
+    "4.04",
+    "4.17",
+    "0.91",
+    "97.39",
+    "105.26",
+    "8.07",
+    "116.70",
+    "141.28",
+    "114.77",
+    "117.45",
+    "21.06",
+    "10.59",
+    "5.97"
+  ]
+}

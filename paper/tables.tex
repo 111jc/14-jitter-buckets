@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\caption{\tr{Held-out end-to-end performance. Each group gives p95 (ms), median (ms) and effective throughput (examples/s).}{独立测试集的端到端性能。各组依次列出 p95（ms）、中位数（ms）及有效吞吐（样本/秒）。}}\label{tab:performance}
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}l*{4}{rrr}@{}}\toprule
+&\multicolumn{3}{c}{\tr{Replay, low jitter}{回放，低抖动}}&\multicolumn{3}{c}{\tr{Replay, bursts}{回放，突发}}
+&\multicolumn{3}{c}{\tr{Gloo, low jitter}{Gloo，低抖动}}&\multicolumn{3}{c}{\tr{Gloo, bursts}{Gloo，突发}}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(l){11-13}
+\tr{Policy}{分桶策略}&p95&p50&\tr{ex/s}{样本/s}&p95&p50&\tr{ex/s}{样本/s}&p95&p50&\tr{ex/s}{样本/s}&p95&p50&\tr{ex/s}{样本/s}\\ \midrule
+\PerformanceRows
+\bottomrule\end{tabular}
+\end{table*}
+\begin{table*}[t]
+\caption{\tr{Paired comparison with the development-selected reference. Brackets give 95\% block-bootstrap intervals.}{与开发集锁定基线的配对比较。方括号内为按时间块自助重采样的 95\% 区间。}}\label{tab:paired}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrr@{}}\toprule
+\tr{Setting}{设置}&\tr{Reference}{基线}&\tr{p95 saved (ms)}{p95 节省（ms）}&\tr{p95 saved (\%)}{p95 降幅（\%）}&\tr{Median change (\%)}{中位步时变化（\%）}&\tr{Throughput change (\%)}{吞吐变化（\%）}\\\midrule
+\PairedRows
+\bottomrule\end{tabular}
+\end{table*}

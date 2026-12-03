@@ -1,0 +1,46 @@
+{
+  "computer": {
+    "Manufacturer": "AZW",
+    "Model": "SER8",
+    "TotalPhysicalMemory": 29841055744
+  },
+  "cpu": {
+    "Name": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+    "NumberOfCores": 8,
+    "NumberOfLogicalProcessors": 16
+  },
+  "os": {
+    "Caption": "Microsoft Windows 11 专业版",
+    "Version": "10.0.26200",
+    "BuildNumber": "26200",
+    "OSArchitecture": "64 位",
+    "TotalVisibleMemorySize": 29141656
+  },
+  "kernel_file_version": "10.0.26100.9974 (WinBuild.160101.0800)",
+  "display": [
+    {
+      "Name": "AMD Radeon 780M Graphics",
+      "DriverVersion": "31.0.24031.5001"
+    }
+  ],
+  "adapters": [
+    {
+      "InterfaceDescription": "Realtek Gaming 2.5GbE Family Controller",
+      "Status": "Up",
+      "LinkSpeed": "2.5 Gbps"
+    }
+  ],
+  "clock": "perf_counter_ns, common Windows QPC on one host; collectives barrier-aligned outside measured steps",
+  "torch": {
+    "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+    "torch": "2.11.0+cpu",
+    "commit": "70d99e998b4955e0049d13a98d77ae1b14db1f45",
+    "numpy": "2.5.4",
+    "gloo": true,
+    "cuda": false,
+    "timer": "QueryPerformanceCounter()"
+  },
+  "native": "Two processes, one PyTorch intra-op and one inter-op thread per process, Gloo/TCP, no affinity binding; FP32 eager.",
+  "tectonic": "Tectonic 0.17.0+20260731",
+  "release_note": "Only the physical adapter and compute-relevant display are included in this public inventory."
+}

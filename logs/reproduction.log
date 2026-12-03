@@ -1,0 +1,32 @@
+test_every_cut_mask_once (test_replay.ReplayTests.test_every_cut_mask_once) ... ok
+test_literal_event_oracle (test_replay.ReplayTests.test_literal_event_oracle) ... ok
+test_matched_means (test_replay.ReplayTests.test_matched_means) ... ok
+test_two_tensor_witness_and_zero (test_replay.ReplayTests.test_two_tensor_witness_and_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.102s
+
+OK
+63 valid partitions and 24 invalid size lists agree
+3072 development candidate rows, all calibrated layouts and native reference selections verified.
+simulation/smooth mean_model p95 savings % [95% CI] [0. 0. 0.] all gates False
+simulation/bursty cap p95 savings % [95% CI] [4.107 4.042 4.168] all gates True
+simulation/zero mean_model p95 savings % [95% CI] [0. 0. 0.] all gates False
+simulation/saturated default p95 savings % [95% CI] [0. 0. 0.] all gates False
+hardware/smooth cap p95 savings % [95% CI] [-4.48  -9.532  0.365] all gates False
+hardware/bursty cap p95 savings % [95% CI] [ -8.074 -12.718  -3.613] all gates False
+{'timed_physical_steps': 7680, 'logical_hardware_method_steps': 13440, 'max_mean_rank_loss_difference': 0.0, 'eager_compile_ms': 0, 'warmup_ms_per_condition_mean': 399.85571458333334, 'setup_ms_rank0_median': 8.66145, 'setup_ms_rank0_max': 1547.8416}
+{'sentinel_layouts': 512, 'exact_sum_and_mean_bucket_calls_per_rank': 2816, 'native_reference_steps_per_layout': 7, 'native_reference_layouts': [[1, 9], [2, 3, 1, 4]], 'max_abs_gradient_difference': 2.9103830456733704e-10, 'max_abs_weight_difference': 3.725290298461914e-09, 'rank_order_audited_steps': {'probe': 26, 'calibration': 240, 'screen': 3360, 'test': 7680}, 'max_mean_rank_loss_difference': 0.0}
+smooth smooth cap 0.0
+smooth smooth mean_model -5.571
+smooth smooth same_k_mean -3.628
+smooth bursty cap 4.558
+smooth bursty mean_model 5.103
+smooth bursty same_k_mean 1.409
+bursty smooth cap 0.0
+bursty smooth mean_model -4.661
+bursty smooth same_k_mean -3.073
+bursty bursty cap 4.107
+bursty bursty mean_model 4.626
+bursty bursty same_k_mean 0.911
+Verified 127 inputs, all synthetic arrays, 15 regenerated result files.

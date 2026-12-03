@@ -1,0 +1,108 @@
+{
+  "parameters_in_bucket_order": [
+    {
+      "id": 0,
+      "name": "layers.9.weight",
+      "shape": [
+        512,
+        512
+      ],
+      "dtype": "torch.float32",
+      "bytes": 1048576
+    },
+    {
+      "id": 1,
+      "name": "layers.8.weight",
+      "shape": [
+        512,
+        512
+      ],
+      "dtype": "torch.float32",
+      "bytes": 1048576
+    },
+    {
+      "id": 2,
+      "name": "layers.7.weight",
+      "shape": [
+        512,
+        512
+      ],
+      "dtype": "torch.float32",
+      "bytes": 1048576
+    },
+    {
+      "id": 3,
+      "name": "layers.6.weight",
+      "shape": [
+        512,
+        512
+      ],
+      "dtype": "torch.float32",
+      "bytes": 1048576
+    },
+    {
+      "id": 4,
+      "name": "layers.5.weight",
+      "shape": [
+        512,
+        512
+      ],
+      "dtype": "torch.float32",
+      "bytes": 1048576
+    },
+    {
+      "id": 5,
+      "name": "layers.4.weight",
+      "shape": [
+        512,
+        512
+      ],
+      "dtype": "torch.float32",
+      "bytes": 1048576
+    },
+    {
+      "id": 6,
+      "name": "layers.3.weight",
+      "shape": [
+        512,
+        512
+      ],
+      "dtype": "torch.float32",
+      "bytes": 1048576
+    },
+    {
+      "id": 7,
+      "name": "layers.2.weight",
+      "shape": [
+        512,
+        512
+      ],
+      "dtype": "torch.float32",
+      "bytes": 1048576
+    },
+    {
+      "id": 8,
+      "name": "layers.1.weight",
+      "shape": [
+        512,
+        512
+      ],
+      "dtype": "torch.float32",
+      "bytes": 1048576
+    },
+    {
+      "id": 9,
+      "name": "layers.0.weight",
+      "shape": [
+        512,
+        512
+      ],
+      "dtype": "torch.float32",
+      "bytes": 1048576
+    }
+  ],
+  "total_bytes": 10485760,
+  "world_size": 2,
+  "hardware_topology": "one Windows host, two CPU ranks, stock PyTorch/Gloo via local TCP; loopback endpoints observed during test",
+  "simulation_topology": "two synchronized ranks, one serialized nonpreemptive collective service channel"
+}

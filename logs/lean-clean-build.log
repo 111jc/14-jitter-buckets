@@ -1,0 +1,5 @@
+ℹ [2/3] Built Partition
+info: .\.\.\.\Partition.lean:53:0: 'Buckets.ordered_coverage' depends on axioms: [propext]
+info: .\.\.\.\Partition.lean:54:0: 'Buckets.exact_sizes' depends on axioms: [propext, Quot.sound]
+info: .\.\.\.\Partition.lean:55:0: 'Buckets.each_once' depends on axioms: [propext]
+Build completed successfully.
